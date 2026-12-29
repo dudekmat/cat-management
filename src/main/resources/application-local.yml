@@ -1,0 +1,22 @@
+spring:
+  docker:
+    compose:
+      enabled: true
+  flyway:
+    locations: classpath:db/migration,classpath:db/sample
+server:
+  servlet:
+    session:
+      cookie:
+        secure: false
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    csrf:
+      enabled: true
+app:
+  admin:
+    username: ${APP_ADMIN_USERNAME:admin}
+    password: ${APP_ADMIN_PASSWORD:admin-local}
